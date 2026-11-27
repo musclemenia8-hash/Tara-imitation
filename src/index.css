@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Luxury Ghee-Colour Inspired Warm Beige Palette */
+  --color-beige: #EDE2CF;
+  --color-secondary-beige: #F1E8D9;
+  --color-ivory: #F6EFE3;
+  --color-nav-beige: #E4D4BC;
+  --color-sand: #E6D7C0;
+  --color-champagne: #C3A477;
+  --color-muted-gold: #B49464;
+  --color-taupe: #695441;
+  --color-espresso: #49392C;
+  --color-muted-brown: #796750;
+  --color-soft-border: #DCCBB1;
+}
+
+@layer base {
+  html {
+    background-color: #EDE2CF;
+    color: #49392C;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    background:
+      radial-gradient(circle at 14% 6%, rgba(195, 164, 119, 0.14), transparent 44%),
+      radial-gradient(circle at 86% 24%, rgba(241, 232, 217, 0.72), transparent 50%),
+      linear-gradient(180deg, #EFE5D3 0%, #EDE2CF 48%, #EADDC8 100%);
+    color: #49392C;
+    min-height: 100vh;
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Custom sleek scrollbar for horizontal sliders */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
